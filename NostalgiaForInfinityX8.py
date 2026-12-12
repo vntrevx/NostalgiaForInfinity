@@ -743,12 +743,12 @@ class NostalgiaForInfinityX8(IStrategy):
   legacy_system_bad_trade_exit_enable = False
   # Also assess a losing residual when realized gains keep the whole trade nonnegative.
   inclusive_bad_trade_exit_enable = False
-  bad_trade_controller_structure_break_exit_enable = True
+  bad_trade_controller_structure_break_exit_enable = False
   bad_trade_controller_structure_break_ema_gap_pct = 35.0
   bad_trade_controller_structure_break_min_adverse_move_pct = 25.0
   # Daily candles the EMA 50 and EMA 200 must already have before the structure break reads them
   bad_trade_controller_structure_break_ema_min_age_days = 30
-  bad_trade_controller_stale_exit_enable = True
+  bad_trade_controller_stale_exit_enable = False
   bad_trade_controller_stale_min_age_days = 100.0
   bad_trade_controller_stale_max_daily_range_pct = 7.0
   bad_trade_controller_stale_min_adverse_move_pct = 10.0
